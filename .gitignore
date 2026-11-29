@@ -1,0 +1,30 @@
+# 敏感配置（config.py已改为os.getenv无硬编码，不再排除）
+.env
+
+# 上传文件
+uploads/
+data/*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
+# 测试/旧文件
+agent*.py
+news.py
+test_*.py
+agent_platform/
+
+# 密钥文件
+.env
+*.env
+
+# 上传的临时文件
+uploads/

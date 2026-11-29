@@ -1,0 +1,50 @@
+{
+  "管理员": {
+    "role": "admin",
+    "allowed_agents": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "allowed_tools": [
+      "*"
+    ],
+    "note": "超级管理员，可使用所有智能体和工具"
+  },
+  "王老师": {
+    "role": "teacher",
+    "allowed_agents": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "allowed_tools": [
+      "cnki_search",
+      "people_daily",
+      "xinwenlianbo",
+      "zhihu_search",
+      "gov_cn",
+      "mcp_call",
+      "save_image",
+      "analyze_data"
+    ],
+    "note": "教师，可使用数据保存/分析等高级工具"
+  },
+  "李同学": {
+    "role": "student",
+    "allowed_agents": [
+      2,
+      3,
+      4
+    ],
+    "allowed_tools": [
+      "people_daily",
+      "xinwenlianbo",
+      "zhihu_search",
+      "gov_cn"
+    ],
+    "note": "学生，默认不能使用 Agent1 和数据工具"
+  }
+}

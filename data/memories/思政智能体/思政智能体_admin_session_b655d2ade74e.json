@@ -1,0 +1,12 @@
+[
+  {
+    "role": "assistant",
+    "content": "❌ 模型调用失败：Error code: 400 - The supported API model names are deepseek-flash, deepseek-v4-pro, but you passed deepseek-vl2. (request_id: 98fd3e0c-be98-4a4a-91a9-ef00977bf2ae)",
+    "ts": "2026-11-28T21:16:53"
+  },
+  {
+    "role": "assistant",
+    "content": "❌ 模型调用失败：Error code: 400 - The supported API model names are deepseek-flash, deepseek-v4-pro, but you passed deepseek-vl2. (request_id: d992f676-c6c4-407b-932c-fbe58f4d9ce4)",
+    "ts": "2026-11-28T21:17:40"
+  }
+]
